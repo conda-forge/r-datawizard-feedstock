@@ -3,7 +3,7 @@
 
 package:
   name: r-datawizard
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3493aadb142e7c581597771c96708583b487160afd6e74bbeacec89a28357f4a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
